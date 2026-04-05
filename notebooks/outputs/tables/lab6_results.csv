@@ -1,0 +1,4 @@
+Pipeline,Accuracy,Improvement
+Snorkel Labeling,0.893,Baseline
+Data Augmentation,0.958,+6.5%
+Data Slicing,0.949,+5.6%
